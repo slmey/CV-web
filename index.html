@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Home - Petri Loots</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!--header-->
+  <header>
+    <nav>
+      <ul class="nav-bar">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact Me</a></li>
+        <li><a href="files/Petri-CV.pdf" download>Download CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Title -->
+  <section class="main-title">
+    <div class="title-overlay">
+      <div class="title-brand">
+        <h1 class="main-title-name" onclick="scrollToWelcome()">Petri Loots</h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- Welcome Section -->
+  <div class="welcome-message" id="welcome">
+    <h1>Student Software Engineer</h1>
+    <p>I am a third-year student at Belgium Campus ITversity, with 4 years of coding experience. Coding languages that I am proficient in include: Java, C#, Python, JavaScript, HTML, CSS. I am experienced in managing team projects and through this experience I have obtained leadership qualities. In addition to this I possess excellent work ethic and constantly strive to broaden my skill set.</p>
+  </div>
+
+  <!-- Technical Skills Section -->
+  <section class="Skills" id="upcoming">
+    <div class="intro-text-block">
+      <h2>Technical Skills Overview</h2>
+      <hr>  
+    </div>
+    <div class="qualification-grid">
+      <div class="quali-card">
+        <img src="images/Python.png" alt="Language 1" />
+        <div class="quali-info">
+          <h3>Python</h3>
+        </div>
+      </div>
+      <div class="quali-card">
+        <img src="images/JavaScript.jpg" alt="Language 2" />
+        <div class="quali-info">
+          <h3>JavaScript</h3>
+        </div>
+      </div>
+      <div class="quali-card">
+        <img src="images/java.jpg" alt="Language 3" />
+        <div class="quali-info">
+          <h3>Java</h3>
+        </div>
+      </div>
+      <div class="quali-card">
+        <img src="images/C.jpg" alt="Language 1" />
+        <div class="quali-info">
+          <h3>C#</h3>
+        </div>
+      </div>
+      <div class="quali-card">
+        <img src="images/html.jpg" alt="Language 1" />
+        <div class="quali-info">
+          <h3>HTML</h3>
+        </div>
+      </div>
+      <div class="quali-card">
+        <img src="images/CSS.jpg" alt="Language 1" />
+        <div class="quali-info">
+          <h3>CSS</h3>
+        </div>
+      </div>
+      <div class="quali-card">
+        <img src="images/sql.jpg" alt="Language 1" />
+        <div class="quali-info">
+          <h3>SQL</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview Section -->
+<section class="Skills">
+  <div class="intro-text-block">
+    <h2>Overview</h2>
+    <hr>
+  </div>
+  <div class="qualification-grid">
+  <!-- Block 1: Name -->
+  <div class="quali-card">
+    <div class="quali-info">
+      <h3>Petri Loots</h3>
+    </div>
+  </div>
+
+  <!-- Block 2: Birth details -->
+  <div class="quali-card">
+    <div class="quali-info">
+      <h3>Born: 2004</h3>
+      <p>22 June 2004</p>
+      <p>Age: 21</p>
+    </div>
+  </div>
+
+  <!-- Block 3: Location -->
+  <div class="quali-card">
+    <div class="quali-info">
+      <h3>Location: South Africa</h3>
+    </div>
+  </div>
+
+  <!-- Block 4: Experience -->
+  <div class="quali-card">
+    <div class="quali-info">
+      <h3>Experience: 4 Years</h3>
+      <p>Started: 2021</p>
+    </div>
+  </div>
+</div>
+</section>
+
+  <!-- Navigation Grid -->
+  <div class="grid-container">
+    <div class="grid-item6">
+      <div id="events">
+        <a href="about.html">About</a>
+      </div>
+    </div>
+    <div class="grid-item8">
+      <a href="contact.html" id="contact">Contact Me</a>
+    </div>
+    <div class="grid-item8">
+      <a href="files/Petri-CV.pdf" download>Download CV</a>
+    </div>
+  </div>
+
+  <!-- JavaScript Scroll -->
+  <script>
+    function scrollToWelcome() {
+      document.getElementById("welcome").scrollIntoView({ behavior: "smooth" });
+    }
+  </script>
+
+  <!--footer-->
+  <footer class="site-footer">
+    <div class="footer-container">
+    <div class="footer-socials">
+      <a href="https://github.com/slmey" target="_blank"><i class="fab fa-github">GitHub</i></a>
+      <a href="https://www.linkedin.com/in/petri-loots-1661b2376/" target="_blank"><i class="fab fa-linkedin">LinkedIn</i></a>
+  </div>
+      <p>&copy; 2025 Petri Loots. All rights reserved.</p>
+      <p class="footer-links">
+        <a href="index.html">Home</a> |
+        <a href="about.html">About</a> |
+        <a href="contact.html">Contact Me</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
